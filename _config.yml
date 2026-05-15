@@ -1,0 +1,30 @@
+title: 科北醫生的微醺診間
+description: 風濕免疫科 × 疼痛科衛教資訊｜林科宏醫師
+author: 林科宏醫師
+email: tmukebei@gmail.com
+lang: zh-TW
+
+# GitHub Pages 官方支援的免費佈景
+theme: jekyll-theme-cayman
+
+url: "https://superkebei.github.io"
+baseurl: "/drkebei-legal"
+
+# Jekyll 不要處理的檔案
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+
+# Markdown 設定
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# 預設 layout
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
